@@ -6,6 +6,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
+
 An end-to-end **Agentic Retrieval-Augmented Generation (RAG)** system built with **LangGraph**, **LangChain**, **Google Gemini**, **ChromaDB**, **FastAPI**, and **Streamlit**.
 
 ## Features
