@@ -28,4 +28,15 @@ agentic-rag-system/
 ├── tests/                 # Automated pytest test suite
 ├── ui.py                  # Streamlit chat and document upload frontend
 ├── .env                   # API keys and runtime configuration (not tracked in Git)
-└── requirements.txt       # Python dependencies
+└── requirements.txt   # Python dependencies
+```
+
+## Live Demo
+
+**[Launch Live App](https://agentic-rag-system-kxkappjrzlyumudcqnqk8bj.streamlit.app/)**
+
+### Document Q&A in Action
+![Live App Demo](assets/live-demo/live_app_demo_screen-1.png)
+
+### Document Indexing
+![Document Indexing](assets/document-indexing/index-img__1.png)
