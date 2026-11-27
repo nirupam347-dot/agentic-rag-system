@@ -1,5 +1,11 @@
 # Agentic RAG System
-
+[![CI](https://github.com/nirupam347-dot/agentic-rag-system/actions/workflows/ci.yml/badge.svg)](https://github.com/nirupam347-dot/agentic-rag-system/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_Workflow-1C3C3C)
+![Gemini](https://img.shields.io/badge/Google_Gemini-API-8E75B2?logo=googlegemini&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
 An end-to-end **Agentic Retrieval-Augmented Generation (RAG)** system built with **LangGraph**, **LangChain**, **Google Gemini**, **ChromaDB**, **FastAPI**, and **Streamlit**.
 
 ## Features
